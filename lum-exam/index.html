@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Optional: Font Awesome JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"
+        integrity="sha512-0X0pG62hJNN3vP6fQtbDNRsTA70vsK1tnE+bBZ5qTqL0U8nyJlcQFV3ayhtq/Y5cHIzoHmr18bODsPwhj/KgkQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</head>
+
+<body>
+
+    <nav class="flex flex-row justify-between w-screen h-auto border p-5 items-center px-10">
+        <div class="flex flex-row gap-3 items-center cursor-pointer">
+            <span class="rounded-full flex items-center justify-center  shadow-lg h-10 w-10">
+                <i class="fa-solid fa-user"></i>
+            </span>
+            <span class="flex gap-3">
+                <P class="font-bold text-xl">SWARAJ</P>
+                <P class="font-bold text-xl text-gray-500">CN</P>
+            </span>
+        </div>
+        <div class="relative">
+            <input type="checkbox" id="toggle" class="peer hidden" />
+            <label for="toggle" class="cursor-pointer md:hidden block">
+                <p class="peer-checked:hidden text-2xl hover:scale-105 transition-all duration-300">
+                    <i class="fa-solid fa-bars"></i>
+                </p>
+
+                <p class="hidden peer-checked:block text-2xl hover:scale-105 transition-all duration-300">
+                    <i class="fa-solid fa-xmark"></i>
+                </p>
+            </label>
+            <div
+                class="hidden peer-checked:flex md:flex flex-col md:flex-row gap-4 absolute right-0 top-12 md:static bg-white p-5 md:p-0 shadow-lg md:shadow-none rounded-lg z-50">
+                <a class="cursor-pointer transition-all hover:text-blue-600">Home</a>
+                <a class="cursor-pointer transition-all hover:text-blue-600">About</a>
+                <a class="cursor-pointer transition-all hover:text-blue-600">Skills</a>
+                <a class="cursor-pointer transition-all hover:text-blue-600">Projects</a>
+                <a class="cursor-pointer transition-all hover:text-blue-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="w-screen h-auto flex flex-col md:flex-row">
+        <div class="md:w-[50%] h-80 flex items-center justify-center overflow-hidden mt-5">
+            <span class="flex flex-col gap-1">
+                <p class="text-xl md:text-5xl font-bold text-blue-400">SWARAJ CN</p>
+                <p class="md:pl-32 text-sm text-gray-500"><i class="fa-solid fa-earth-europe"></i> kasaragod , india</p>
+
+                <span class="py-5">
+                    <p class="w-96 text-justify text-gray-600">
+                        I am a BCA graduate specializing in Computer Software Engineering from Kannur University,
+                        currently working as a MERN Stack Intern at Luminar Technolab.
+                    </p>
+                </span>
+            </span>
+        </div>
+        <div class="md:w-[50%] h-80 items-center flex justify-center ">
+            <div class="rounded-full h-52 w-52 overflow-hidden shadow-lg group">
+                <img src="./person.avif" alt=""
+                    class="object-cover h-full w-full group-hover:scale-105 cursor-pointer transition-all duration-300">
+            </div>
+        </div>
+    </section>
+
+    <div class="flex flex-row justify-center items-center py-2 gap-1 md:gap-5">
+        <a href="#"
+            class="border px-5 rounded-2xl cursor-pointer shadow-md md:py-2 transition-all duration-300 font-medium bg-black text-white hover:bg-white hover:text-black">Hire
+            Me</a>
+        <a href="#"
+            class="border px-5 rounded-2xl cursor-pointer shadow-md md:py-2 transition-all duration-300 font-medium hover:bg-black hover:text-white"
+            download="...pdf"> Download cv </a>
+    </div>
+
+    <!-- about section -->
+    <div class="w-full flex items-center">
+        <p class="text-xl font-bold px-3 text-gray-500">About Me !</p>
+    </div>
+    <section class="flex md:flex-row flex-col w-full h-auto">
+        <div class="md:w-[50%] h-auto">
+            <p class="w-full text-justify px-5 py-10">
+
+                I am a BCA graduate specializing in Computer Software Engineering from Kannur University, currently
+                working as a MERN Stack Intern at Luminar Technolab.
+
+                I have hands-on experience in building full-stack web applications using MERN STACK with a strong focus
+                on backend development and API design.
+
+                I am also trained in Machine Learning and Ethical Hacking, which helps me build secure and scalable
+                applications.
+            </p>
+            <div class="w-full flex-row hidden md:flex px-5 gap-2">
+                <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300">
+                    HTML
+                </span>
+                 <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300">
+                    CSS
+                </span>
+                 <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300">
+                    BOOTSTRAP
+                </span>
+                 <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300">
+                    TAILWIND CSS
+                </span>
+                 <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300">
+                    JAVA SCRIPT
+                </span>
+                 <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300">
+                    REACT
+                </span>
+                 <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300">
+                    3 JS
+                </span>
+                 <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300">
+                    ANGULAR
+                </span>
+            </div>
+        </div>
+
+        <div class="md:w-[50%] h-auto md:px-20">
+
+            <span class="flex items-center font-semibold text-slate-400">
+                EDUCATION !
+            </span>
+
+            <div class="w-full flex flex-col mt-5 gap-3">
+               <span class="flex flex-row gap-2 items-center"> <i class="fa-solid fa-user-graduate"></i> <p class="font-semibold text-xs md:text-lg">St. Jude's Arts & Science College</p> | <p class="font-semibold  text-xs md:text-lg">KANNUR UNIVERSITY</p> | <p class="font-semibold  text-xs md:text-lg"> 2023-26</p></span>
+               <span><p class="font-semibold  text-xs md:text-lg">BACHELOR OF COMPUTER APPLICATIONS</p></span>
+                <div class="w-full flex-row hidden md:flex px-5 gap-2">
+                <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300 text-xs">
+                    SOFTWARE ENGINEERING
+                </span>
+                <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300 text-xs">
+                    ALGORITHM
+                </span>
+                <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300 text-xs">
+                    DATA STRUCTURE
+                </span>
+                <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300 text-xs">
+                    OPERATING SYSTEM
+                </span>
+            </div>
+
+            <span class="flex flex-row gap-2 items-center"> <i class="fa-solid fa-user-graduate"></i> <p class="font-semibold text-xs md:text-lg">LUMINAR TECHNOLAB</p> | <p class="font-semibold  text-xs md:text-lg">INTERNSHIP</p> | <p class="font-semibold  text-xs md:text-lg"> 2026</p></span>
+               <span><p class="font-semibold  text-xs md:text-lg">MERN STACK</p></span>
+                <div class="w-full flex-row hidden md:flex px-5 gap-2">
+                <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300 text-xs">
+                    REACT JS
+                </span>
+                <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300 text-xs">
+                    NODE JS
+                </span>
+                <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300 text-xs">
+                    EXPRESS JS
+                </span>
+                <span class="border px-5 py-2 rounded-full hover:bg-gray-300 cursor-pointer transition-all duration-300 text-xs">
+                    MONGODB
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- skills -->
+
+    <section class="w-full h-auto">
+        <div class="w-full">
+
+        </div>
+        <div class="w-full flex md:flex-row flex-auto">
+            <div class="p-5 flex flex-col">
+               
+            </div>
+        </div>
+    </section>
+
+
+
+</body>
+
+</html>
